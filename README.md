@@ -30,17 +30,14 @@ U.S. Army veteran · [CISA](https://www.credly.com/go/96Sb7vqV4hSCU3YOUSAGug) ·
 
 ## Featured work
 
-**cybersecurity**
+**[cybersecurity](https://github.com/nanaakuffo1/cybersecurity)**  
 Governance as code, including policy as code: versioned policies, control crosswalks, IAM audit method, vendor risk logic, and an evidence pipeline.
 
-**compliance-evidence-mapper**
-Python tooling that maps cloud evidence to controls for human review.
+**[compliance-evidence-mapper](https://github.com/nanaakuffo1/compliance-evidence-mapper)**  
+Python tooling that collects AWS evidence and maps it to NIST SP 800-53 and SOC 2 controls for human review.
 
-**app-engineering-baseline**
-Secure SDLC baseline: CI scanning, branch protection, and artifact integrity.
-
-**grc-handson**
-Sanitized case studies on customer trust, vendor risk, POA&M, and privacy workflows.
+**[cybersecurity-skillset](https://github.com/nanaakuffo1/cybersecurity-skillset)**  
+Hands-on cloud IAM access audit across AWS and Microsoft Entra ID, with synthetic evidence, automated checks, methodology, and sample reporting.
 
 ## How I work
 
